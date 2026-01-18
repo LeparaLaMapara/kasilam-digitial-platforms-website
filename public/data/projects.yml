@@ -1,0 +1,20 @@
+- name: Diretor of Photography Portfolio
+  description: Business website for a professional photography service.
+  url: https://zibuyilegumede.vercel.app
+  image: https://zibuyilegumede.vercel.app/media/branding/branding.png
+
+- name: LadyP Kitchen
+  description: Business website for a personal chef and catering service.
+  url: https://ladypkitchen.vercel.app/
+  image: https://ladypkitchen.vercel.app/media/branding/branding.png
+
+
+- name: Mokebe Cleaning Services
+  description: Business website for a residential and commercial cleaning service.
+  url: https://mokebecleaners.vercel.app
+  image: https://mokebecleaners.vercel.app/media/branding/branding.png
+
+- name: Ubunye Ecosystems Research and Consulting Company
+  description: Business website for a tech startup.
+  url: https://uaie-fyls.vercel.app
+  image: https://uaie-fyls.vercel.app/media/branding/branding.png
